@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>table in css</title>
+    <style>
+    table,tr,th,td{ 
+        border : 2px solid rgb(9, 13, 2);
+        border-collapse: collapse;
+        margin: 20px 120px 50px ;
+        width: 300px ;
+        height: 50px;
+        text-align: left;
+    }
+    tr:hover{
+        background-color: blue;
+        color: brown;
+        transition: 2s;
+        transform: rotate(140deg);
+        cursor: pointer;
+    }
+    tr:nth-child(odd)
+    {
+        background-color: aqua;
+        color: pink;
+        font-size: 30px;
+    }
+    </style>
+</head>
+<body>
+    <table>
+        <tr 
+        style="color: red;"
+        background-color="green;"
+        >
+            <th> Roll No.</th>
+            <th>Name</th>
+            <th>Regis.No</th>
+        </tr>
+        <tr>
+            <td>JP</td>
+            <td>7</td>
+            <td>12520574</td>
+        </tr>
+        <tr>
+            <td>ghj</td>
+            <td>87</td>
+            <td>67899</td>
+        </tr>
+    </table>
+    
+</body>
+</html>
